@@ -1353,6 +1353,10 @@ p
 print (p.edad)
 # Salida: Persona('Ana', 28)
 
+#le meto un cambio pata github
+
 #La diferencia principal es el público objetivo. El método __str__ está diseñado para el usuario final
 #  (entregando un texto legible y amigable), mientras que __repr__ es para el 
 # programador (entregando información exacta y técnica para depurar y recrear el objeto)
+
+#le meto un cambio pata github
